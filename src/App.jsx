@@ -1,11 +1,14 @@
-import { useState } from 'react'
-
+import Pages from "./pages";
+import TopNav from "./components/organisms/TopNav";
 
 function App() {
-  const [count, setCount] = useState(0)
+ 
 
   return (
-<div></div>
+<div>
+  <TopNav />
+  <Pages />
+</div>
   )
 }
 

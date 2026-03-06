@@ -6,6 +6,7 @@ import Products from './Products';
 import Quotes from './Quotes';
 import Recipes from './Recipes';
 import Todos from './Todos';
+import Home from './Home';
 
 
 
@@ -13,6 +14,7 @@ import Todos from './Todos';
 export default function Pages(){
     return(
        <Routes>
+        <Route path='Home' element={<Home/>}/>
         <Route path='Carts' element={<Carts/>} />
         <Route path='Comments' element={<Comments/>} />
         <Route path='Posts' element={<Posts/>} />
