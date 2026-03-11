@@ -16,6 +16,7 @@ export default function Carts() {
                     <div>{item.quantity}</div>
                     <div>${item.total}</div>
                     <div>${item.discountedTotal}</div>
+                    <div>{item.thumbnail}</div>
                 </div>
                 ))}
             </div>
